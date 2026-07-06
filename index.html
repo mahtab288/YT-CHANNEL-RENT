@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Viewport tag ko aur strict kiya gaya hai taaki mobile par perfectly scale ho -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>YouTube Channel Rent Program</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            overflow-x: hidden; /* Horizontal scroll/glitch rokne ke liye */
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Header Section -->
+    <header class="bg-red-600/95 backdrop-blur-sm text-white py-4 shadow-md sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-3 sm:px-4 flex items-center justify-center space-x-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 sm:h-8 sm:w-8" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.797.26-4.385 2.553-4.385 8.816 0 6.261.588 8.553 4.385 8.814 3.6.246 11.627.246 15.23 0 3.797-.26 4.385-2.553 4.385-8.814 0-6.262-.588-8.555-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/>
+            </svg>
+            <h1 class="text-lg sm:text-2xl md:text-3xl font-bold tracking-wide">Channel Rent Program</h1>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-4xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+
+        <!-- Intro Alert -->
+        <div class="bg-yellow-50 border-l-4 border-yellow-400 p-3 sm:p-4 rounded-r shadow-sm">
+            <div class="flex items-center">
+                <div class="flex-shrink-0">
+                    <svg class="h-5 w-5 text-yellow-400" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+                <div class="ml-3">
+                    <p class="text-sm sm:text-base text-yellow-800 font-semibold">
+                        📢 Kripya Is Article Ko Pura Dhyan Se Padhein!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Greeting Section -->
+        <section class="bg-white p-5 sm:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-lg sm:text-xl font-bold mb-3 text-gray-900">Hey Creators! 👋</h2>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed mb-4">
+                Agar aapke paas <span class="font-bold text-red-600">100K, 500K, 1 Million (10 Lakh)</span> ya usse bhi zyada Subscribers wala YouTube Channel hai, to aap us channel ko Daily Rent par dekar ek achhi passive income generate kar sakte hain.
+            </p>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
+                Is article me humne har chhoti-badi baat ko detail me explain kiya hai. Hamari request hai ki aap ise shuru se lekar end tak dhyan se padhein, taaki baad me aapko kisi bhi tarah ka doubt ya misunderstanding na rahe.
+            </p>
+        </section>
+
+        <!-- Income Section -->
+        <section class="bg-white p-5 sm:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h3 class="text-lg sm:text-xl font-bold mb-4 text-gray-900 border-b pb-2">💰 Daily Income Kitni Ho Sakti Hai?</h3>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed mb-4">
+                Har YouTube Channel ki value alag hoti hai. Isliye kisi bhi channel ki earning uske Subscribers, Audience Quality, Country, Engagement, Activity aur Overall Performance ke hisaab se decide hoti hai.
+            </p>
+            <div class="bg-green-50 p-4 rounded-lg border border-green-100 mb-4">
+                <p class="text-base sm:text-lg text-green-800 font-semibold">
+                    Example: Agar kisi channel par lagbhag 1 Million Subscribers hain, to us channel par approximately $50-$70 Per Day tak mil sakta hai.
+                </p>
+            </div>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
+                <span class="font-bold">Lekin yaad rakhein ki yeh koi fixed amount nahi hai.</span><br>
+                Kuch channels par isse kam payment mil sakti hai, aur kuch channels par isse bhi zyada payment mil sakti hai. Final amount channel ki quality aur testing ke baad hi bataya ja sakta hai.
+            </p>
+        </section>
+
+        <!-- Acceptable Channels Section -->
+        <section class="bg-white p-5 sm:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h3 class="text-lg sm:text-xl font-bold mb-4 text-gray-900 border-b pb-2">📺 Hum Kis Type Ke Channels Rent Par Lete Hain?</h3>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed mb-4">Aap hume lagbhag har type ka YouTube Channel bhej sakte hain. Jaise:</p>
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-base sm:text-lg text-gray-700 mb-5">
+                <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Monetized Channel</li>
+                <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Non-Monetized Channel</li>
+                <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Copyright Strikes Wala Channel</li>
+                <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Community Guidelines Warning</li>
+                <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Inactive Channel</li>
+                <li class="flex items-center"><svg class="w-5 h-5 text-green-500 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Active Channel</li>
+            </ul>
+            <p class="text-sm sm:text-base text-gray-700 leading-relaxed bg-gray-50 p-4 rounded border border-gray-200">
+                Yaani agar aapke channel par pehle se strike ya warning bhi lagi hui hai, tab bhi aap hume bhej sakte hain. Hum pehle uski checking karenge, uske baad hi final decision lenge.
+            </p>
+        </section>
+
+        <!-- Process Section -->
+        <section class="bg-white p-5 sm:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h3 class="text-lg sm:text-xl font-bold mb-6 text-gray-900 border-b pb-2">⚙️ Channel Rent Process Kaise Kaam Karta Hai?</h3>
+            
+            <div class="space-y-5">
+                <div class="flex items-start">
+                    <div class="flex-shrink-0 h-8 w-8 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-sm">1</div>
+                    <p class="ml-3 sm:ml-4 text-base sm:text-lg text-gray-700 mt-1">Sabse pehle aap hume apne YouTube Channel ki information denge.</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="flex-shrink-0 h-8 w-8 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-sm">2</div>
+                    <p class="ml-3 sm:ml-4 text-base sm:text-lg text-gray-700 mt-1">Hum channel ka analysis karke batayenge ki approximately per day kitni payment mil sakti hai.</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="flex-shrink-0 h-8 w-8 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-sm">3</div>
+                    <p class="ml-3 sm:ml-4 text-base sm:text-lg text-gray-700 mt-1">Agar aap agree karte hain, tab hum aapko ek Gmail Address provide karenge, jise aapko sirf apne channel ka <span class="font-bold">Manager Access</span> dena hoga.</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="flex-shrink-0 h-8 w-8 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-sm">4</div>
+                    <p class="ml-3 sm:ml-4 text-base sm:text-lg text-gray-700 mt-1">Manager Access milne ke baad hum channel ko lagbhag 10 se 20 minute tak testing ke liye check karenge.</p>
+                </div>
+                <div class="flex items-start">
+                    <div class="flex-shrink-0 h-8 w-8 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-sm">5</div>
+                    <div class="ml-3 sm:ml-4 text-base sm:text-lg text-gray-700 mt-1 w-full">
+                        <p class="mb-3">Testing complete hote hi hum aapko bata denge ki:</p>
+                        <div class="bg-green-50 text-green-700 p-3 rounded mb-2 flex items-center"><svg class="w-5 h-5 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Aapka Channel Rent Par Accept Kiya Gaya Hai.</div>
+                        <p class="text-center text-sm mb-2 text-gray-500">Ya</p>
+                        <div class="bg-red-50 text-red-700 p-3 rounded flex items-center"><svg class="w-5 h-5 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg> Kisi wajah se Reject Kiya Gaya Hai.</div>
+                        <p class="text-sm sm:text-base text-gray-500 mt-3">Agar reject hota hai to hum aapke channel par koi kaam nahi karenge aur process wahi khatam ho jayega.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Payment Section -->
+        <section class="bg-white p-5 sm:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h3 class="text-lg sm:text-xl font-bold mb-3 text-gray-900 border-b pb-2">💳 Payment Kab Se Milegi?</h3>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
+                Agar testing ke baad aapka channel successfully rent par accept ho jata hai, to uske agle din se hi aapki <span class="font-bold text-green-600">Daily Payment Start</span> kar di jayegi. Uske baad jab tak channel rent par rahega, aapko daily basis par payment di jayegi.
+            </p>
+        </section>
+
+        <!-- Risk Section -->
+        <section class="bg-red-50 p-5 sm:p-8 rounded-xl shadow-sm border border-red-200">
+            <h3 class="text-lg sm:text-xl font-bold mb-4 text-red-800 flex items-center border-b border-red-200 pb-2">
+                <svg class="w-6 h-6 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                Important Risk (Ise Zarur Padhein)
+            </h3>
+            <p class="text-base sm:text-lg text-red-900 leading-relaxed mb-4 font-medium">Hum aapse koi bhi baat chhupana nahi chahte. Isliye jo bhi possible risks hain, hum pehle hi clear kar dena chahte hain.</p>
+            <p class="text-base sm:text-lg text-red-800 mb-2">YouTube Channel Rent Program me kuch situations me:</p>
+            <ul class="list-disc pl-5 text-base sm:text-lg text-red-800 space-y-2 mb-4">
+                <li>Copyright Strike aa sakti hai.</li>
+                <li>Community Guidelines Warning aa sakti hai.</li>
+                <li class="font-bold">Rare cases me Channel Suspend ya Delete bhi ho sakta hai.</li>
+            </ul>
+            <p class="text-sm sm:text-base text-red-900 leading-relaxed bg-white bg-opacity-60 p-4 rounded">
+                Lekin aise cases bahut kam dekhne ko milte hain. Hamare experience ke hisaab se zyadatar channels safe rehte hain aur owners ko regular payment milti rehti hai. Phir bhi, kyunki YouTube ka final control hamare ya aapke haath me nahi hota, isliye is risk ko samajhna aur accept karna aapki zimmedari hogi.
+            </p>
+        </section>
+
+        <!-- Preferences Section -->
+        <section class="bg-white p-5 sm:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h3 class="text-lg sm:text-xl font-bold mb-3 text-gray-900 border-b pb-2">📈 Hum Bade Channels Ko Hi Kyu Prefer Karte Hain?</h3>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed mb-4">
+                Hamari pehli preference hamesha aise channels hote hain jinke Subscribers Million me hote hain. Iska reason yeh hai ki bade channels generally zyada stable hote hain aur unme issues aane ke chances bhi comparatively kam hote hain.
+            </p>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
+                Agar kisi creator ke paas Million Subscribers wala channel hai lekin us channel se earning nahi ho rahi ya bahut kam earning ho rahi hai, to uske liye Channel Rent Program ek achha option ho sakta hai. Isse owner ko bina channel beche daily income mil sakti hai.
+            </p>
+        </section>
+
+        <!-- Transparency Section -->
+        <section class="bg-white p-5 sm:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h3 class="text-lg sm:text-xl font-bold mb-3 text-gray-900 border-b pb-2">🔍 Hamari Transparency</h3>
+            <p class="text-base sm:text-lg text-gray-700 leading-relaxed">
+                Humne is article me har zaruri information pehle hi share kar di hai. Hum kisi bhi information ko chhupane me believe nahi karte. Hamara purpose sirf itna hai ki aap decision lene se pehle har cheez ko achhi tarah samajh lein. Taaki future me na aapko koi confusion ho aur na hi kisi baat ko lekar misunderstanding ho.
+            </p>
+        </section>
+
+        <!-- CTA / Terms Section -->
+        <section class="bg-gray-800 text-white p-6 sm:p-8 rounded-xl shadow-lg mt-8">
+            <h3 class="text-xl sm:text-2xl font-bold mb-4 text-center">Terms & Conditions & Final Confirmation</h3>
+            <p class="text-base sm:text-lg text-gray-300 text-center mb-6 max-w-2xl mx-auto">
+                WhatsApp par <strong>"Yes"</strong> bhejne ka matlab hoga ki aapne article dhyan se padha hai, har point ko samajh liya hai, aur sabhi Terms & Conditions ko bina kisi pressure ke accept kar rahe hain.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <!-- Accept Button -->
+                <button onclick="contactWhatsApp('yes')" class="w-full sm:w-auto bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-full flex items-center justify-center transition-all duration-200 shadow-lg active:scale-95 text-lg">
+                    <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Send "Yes"
+                </button>
+                
+                <!-- Decline Button -->
+                <button onclick="contactWhatsApp('no')" class="w-full sm:w-auto bg-gray-600 hover:bg-gray-700 text-white font-bold py-4 px-8 rounded-full flex items-center justify-center transition-all duration-200 shadow-lg active:scale-95 text-lg">
+                    I'm Not Interested
+                </button>
+            </div>
+
+            <p class="text-sm sm:text-base text-gray-400 text-center mt-6">
+                Agar kisi bhi point ko lekar aapke mann me koi sawal ho, to pehle hume poochiye. Hum aapke har question ka jawab dene ki poori koshish karenge. Dhanyavaad. ❤️
+            </p>
+        </section>
+    </main>
+
+    <footer class="text-center py-6 text-gray-500 text-sm mt-4 border-t border-gray-200">
+        &copy; 2026 YouTube Channel Rent Program. All rights reserved.
+    </footer>
+
+    <!-- WhatsApp Logic Script -->
+    <script>
+        function contactWhatsApp(type) {
+            // Number is split to prevent simple code scraping
+            const p1 = "91900";
+            const p2 = "64140";
+            const p3 = "83";
+            const targetNum = p1 + p2 + p3;
+            
+            let message = "";
+            
+            if (type === 'yes') {
+                message = "Yes, maine article dhyan se padh liya hai aur main sabhi Terms & Conditions se agree karta hu. Main apna YouTube channel rent par dena chahta hu.";
+            } else {
+                message = "I'm Not Interested in the YouTube Channel Rent Program.";
+            }
+            
+            // Mobile devices par 100% app open karne ke liye 'wa.me' link
+            const whatsappUrl = `https://wa.me/${targetNum}?text=${encodeURIComponent(message)}`;
+            
+            window.location.href = whatsappUrl; 
+        }
+    </script>
+</body>
+</html>
+
+
